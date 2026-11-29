@@ -4,10 +4,10 @@
   "source_url": "https://en.wikipedia.org/wiki/List_of_accidents_and_incidents_involving_commercial_aircraft",
   "status": "success",
   "record_count": 0,
-  "generated_at": "2026-11-22T10:30:22.408309Z",
-  "started_at": "2026-11-22T10:30:21.782732Z",
-  "completed_at": "2026-11-22T10:30:22.408309Z",
-  "duration_seconds": 0.63,
+  "generated_at": "2026-11-29T11:14:23.220366Z",
+  "started_at": "2026-11-29T11:14:22.821476Z",
+  "completed_at": "2026-11-29T11:14:23.220366Z",
+  "duration_seconds": 0.4,
   "scrape_config": {
     "concurrency": 5,
     "delay_seconds": 0.4
